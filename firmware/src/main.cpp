@@ -18,7 +18,14 @@
 #include "axis_config.h"
 #include "commands.h"
 
-Axis index_axis(INDEX_AXIS);
+#ifdef BENCH_AXIS
+static_assert(BENCH_AXIS >= 1 && BENCH_AXIS <= 6, "BENCH_AXIS must be 1..6");
+#define AXIS_CFG BENCH_AXES[BENCH_AXIS - 1]
+#else
+#define AXIS_CFG INDEX_AXIS
+#endif
+
+Axis index_axis(AXIS_CFG);
 Commander commander(Serial);
 
 void setup() {
@@ -31,6 +38,10 @@ void setup() {
   SimpleFOCDebug::enable(&Serial);
 
   Serial.println("trueskate-ai-hardware / teensy41");
+  Serial.printf("pins %s: IN1=%u IN2=%u IN3=%u EN=%u CS=%u  align %.1f V\n",
+                AXIS_CFG.name, AXIS_CFG.pin_in1, AXIS_CFG.pin_in2,
+                AXIS_CFG.pin_in3, AXIS_CFG.pin_enable, AXIS_CFG.pin_sensor_cs,
+                AXIS_CFG.voltage_sensor_align);
 
   if (!index_axis.begin()) {
     Serial.println("FATAL: axis begin() failed");

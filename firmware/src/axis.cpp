@@ -3,12 +3,27 @@
 Axis::Axis(const AxisConfig& cfg)
     : cfg_(cfg),
       motor_(cfg.pole_pairs, cfg.phase_resistance),
-      driver_(cfg.pin_in1, cfg.pin_in2, cfg.pin_in3, cfg.pin_enable),
-      sensor_(AS5048_SPI, cfg.pin_sensor_cs) {}
+      driver_(cfg.pin_in1, cfg.pin_in2, cfg.pin_in3, cfg.pin_enable) {
+  // SimpleFOC 2.4 never initialises the feed-forward terms, and move()
+  // adds them to every voltage command. A global motor sits in zeroed
+  // .bss, so it works; an Axis built with `new` gets reused heap and
+  // commands garbage. On the bench, every axis after the first heap
+  // allocation aligned but would not spin.
+  motor_.feed_forward_voltage = {0, 0};
+  motor_.feed_forward_current = {0, 0};
+  if (cfg.mux_channel >= 0) {
+    mux_sensor_ = new MuxAS5600(cfg.mux_channel);
+    sensor_ = mux_sensor_;
+  } else {
+    spi_sensor_ = new MagneticSensorSPI(AS5048_SPI, cfg.pin_sensor_cs);
+    sensor_ = spi_sensor_;
+  }
+}
 
 bool Axis::begin() {
-  sensor_.init();
-  motor_.linkSensor(&sensor_);
+  if (spi_sensor_) spi_sensor_->init();
+  else mux_sensor_->init();
+  motor_.linkSensor(sensor_);
 
   driver_.voltage_power_supply = cfg_.voltage_power_supply;
   driver_.voltage_limit = cfg_.driver_voltage_limit;
@@ -60,7 +75,7 @@ void Axis::update() {
   if (!foc_ready_) {
     // Keep the angle fresh for monitoring, but do not commutate: without
     // an alignment the electrical angle is meaningless.
-    sensor_.update();
+    sensor_->update();
     return;
   }
   motor_.loopFOC();   // SimpleFOC 2.4 does not call this from move()

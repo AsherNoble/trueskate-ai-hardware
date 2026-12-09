@@ -63,6 +63,27 @@ case TorqueControlType::voltage:
 current cap on this path**: at 5.6 Ω, `voltage_limit = 2` allows ~0.36 A at
 stall.
 
+**`feed_forward_voltage` and `feed_forward_current` are never initialised,
+and every torque branch adds them in** (the `+ feed_forward_voltage.q`
+above, and `voltage.d = feed_forward_voltage.d`). A global `BLDCMotor` sits
+in zeroed `.bss`, so single-axis sketches never see it. `Axis` is built with
+`new`, and reused heap gave some axes garbage: the `V` register dump in
+`bench/multi_axis` showed one axis commanding `Ua ≈ 4.8e28` V, which clamps
+all three phases to the same duty (zero net voltage), while another got
+`Uq = 7.44` V for a 1.00 V target. Symptoms on the TSAI-FOC6 carrier:
+`initFOC` passes with pole-pair check OK (alignment goes through
+`setPhaseVoltage` directly and never reads the feed-forward terms), then the
+axis sits still with ±1° jitter under any target. Which axis died depended
+on build composition and allocation order. In the four-GM build it was A3
+(0 rev, while A1/A4 did ~15); in the A3+A4 and A3+A5 pair builds it was A4
+or A5. A3 alone was fine. Meter checks of the
+drive path, a Mini swap and the shared-FlexPWM-submodule theory were all red
+herrings. **Fix: `Axis::Axis` zeroes both terms.** After it, all six axes
+align and spin alone and together at matching speeds (0.5 V for 2 s:
+GM3506 2.7–2.9 rev, 2804 4.6–5.2 rev, unchanged with all six running).
+Earlier per-axis speed figures from the multi-axis bench were inflated by
+the garbage and are void.
+
 **`SIMPLEFOC_TEENSY4_FORCE_CENTER_ALIGNED_3PWM` must be a build flag.** A
 `#define` in the sketch never reaches the library's own `.cpp` translation
 units, where the PWM setup lives. See `firmware/platformio.ini`.
@@ -119,3 +140,66 @@ not a tracking error.
 **The SimpleFOC Mini's power pads are 3.81 mm pitch**, off the 2.54 mm
 breadboard grid. Use the supplied screw terminal; do not try to seat the
 board across breadboard rows by its power pads.
+
+## Wrist (STS3215)
+
+Two Feetech STS3215 on a Seeed Bus Servo Driver Board, Teensy Serial8
+(TX 35 → board "TX", RX 34 ← board "RX"), 1 Mbaud. Board 3V3/GND from the
+mux supply, 12 V straight from the PSU, board 5 V and USB unconnected.
+Bring-up sketch: `firmware/bench/sts_ping` (`pio run -e sts_ping`).
+
+The servos arrived already configured, not at factory defaults: IDs 7 and 8,
+P 16 / D 32 / I 0, max torque 500 (of 1000), and per-servo angle windows.
+Now **ID 11 = left** (was 8), **ID 12 = right** (was 7), both locked to
+EEPROM and confirmed across a power cycle. Other settings left as found:
+
+| | Left (11) | Right (12) |
+|---|---|---|
+| Angle window (min / max) | 1428 / 3016 | 63 / 3945 |
+| Rest position at bring-up | 2677 | 28 |
+
+**The right servo rested below its own min-angle limit.** A move back to 28
+clamped at 63 and stopped at 67 with load 28/1000. That looked like
+friction, but it was the angle limit. Pick wrist neutrals inside both windows.
+
+±50-count single, paired (sync write 0x83) and opposed moves each settle
+within 3–7 counts and return to start.
+
+**Direction map** (slow ±100-count ramps, observed on the assembled wrist;
+"up/down" is each servo's side of the U-joint):
+
+| Command | Left (11) | Right (12) | Wrist |
+|---|---|---|---|
+| Left +d | up | — | — |
+| Right +d | — | down | — |
+| Both +d (sync) | up | down | **roll**: tilts sideways |
+| Left −d, right +d | down | down | **pitch**: bends down |
+
+The servos are mounted mirrored: +counts is up on the left and down on the
+right. So, with pitch `p` (+ = down) and roll `r` (+ = left side up, right
+side down), in counts from neutral:
+
+```
+left  = neutral_L + r - p
+right = neutral_R + r + p
+```
+
+**The rest pose sits at range ends.** The right servo rests at ~70, just
+inside its min of 63, so from rest it can only go down (+). The left servo
+rests at 2675, 341 counts below its max of 3016. Pitch-up and roll-right-up
+are blocked at rest. Wrist neutrals belong mid-window, not at the rest pose.
+
+**Wrist range and neutral** (slow 10-count steps, stopping on lag > 40 or
+load > 200; normal moves read load ~30):
+
+- **The right servo limits everything.** Above R ≈ 215 its load climbs
+  steadily (−76 → −188) and it falls behind, in pitch-down and roll+ alike.
+  Placed by hand at "most down" with torque off, it read R = 211. The left
+  servo moved freely (load 20–40) everywhere tested. The right servo's free
+  band is **74 → ~215** (rest → resistance), about 140 counts (12°). The
+  low end is its saved min-angle limit of 63.
+- Pitch: 0 (rest, up end) to ~132 (11.6°, hand-found). Trimming the U-joint
+  bolts eased the left side (stop load 144 → 92) but not the right.
+- **Neutral: L 2613, R 149** (p 66, r 5 in the frame above, with rest
+  L 2671 / R 74 as p 0, r 0). This is mid-pitch and the middle of the
+  right servo's free band. It holds at load ~25.

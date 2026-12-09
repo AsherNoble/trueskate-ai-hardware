@@ -12,6 +12,7 @@
 #include <SimpleFOC.h>
 
 #include "axis_config.h"
+#include "mux_as5600.h"
 
 class Axis {
  public:
@@ -36,6 +37,8 @@ class Axis {
   bool ready() const { return foc_ready_; }
   bool enabled() const { return driver_enabled_; }
   const AxisConfig& config() const { return cfg_; }
+  // Bench: read-only view of the SimpleFOC motor (phase voltages etc.).
+  const BLDCMotor& motor() const { return motor_; }
 
   // Blocking closed-loop move of `travel` radians, capped at `rpm`.
   // Angle mode; returns true if it arrived inside `tolerance_rad` before
@@ -52,6 +55,13 @@ class Axis {
   int   sensorDirection() const { return (int)motor_.sensor_direction; }
   bool  poleCheckOk() const { return motor_.pp_check_result; }
 
+  // Sensor angle (rad, accumulated) as of the last update().
+  float sensorAngle() { return sensor_->getAngle(); }
+  // AS5600 axes: did the mux and sensor ACK at begin(); raw count of the
+  // last read (-1 = failed). SPI axes: true / -1.
+  bool  sensorPresent() const { return mux_sensor_ ? mux_sensor_->present() : true; }
+  int   sensorRaw() const { return mux_sensor_ ? mux_sensor_->lastRaw() : -1; }
+
   void setMotionMode(MotionControlType mode) { motor_.controller = mode; }
   MotionControlType motionMode() const { return motor_.controller; }
 
@@ -59,7 +69,9 @@ class Axis {
   AxisConfig          cfg_;
   BLDCMotor           motor_;
   BLDCDriver3PWM      driver_;
-  MagneticSensorSPI   sensor_;
+  MagneticSensorSPI*  spi_sensor_ = nullptr;  // AS5048A, mux_channel < 0
+  MuxAS5600*          mux_sensor_ = nullptr;  // AS5600, mux_channel >= 0
+  Sensor*             sensor_ = nullptr;      // whichever of the two
 
   bool foc_ready_ = false;
   bool driver_enabled_ = false;
