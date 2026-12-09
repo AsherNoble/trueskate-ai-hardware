@@ -1,0 +1,99 @@
+Reference,Value,Footprint,LCSC,Assembly,Notes
+J1,Teensy 4.1 FEMALE 1x24,TrueSkate:Edge_PinSocket_1x24_P2.54mm_Vertical,,Hand,"Physical pin legend: GND,0,1,2,3,4,5,6,7,8,9,10,11,12,3V3,24,25,26,27,28,29,30,31,32"
+J2,Teensy 4.1 FEMALE 1x24,TrueSkate:Edge_PinSocket_1x24_P2.54mm_Vertical,,Hand,"Physical pin legend: VIN,GND,3V3,23,22,21,20,19,18,17,16,15,14,13,GND,41,40,39,38,37,36,35,34,33"
+J11,Mini v1.0 / 15-hole socket,TrueSkate:SimpleFOC_Mini_v1.0,,Hand,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J21,MOTOR PHASES male 1x3,TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical,,Hand,
+J31,SM06B-SRSS-TB,TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,JLC,AS5048A SPI encoder; genuine JST
+J41,AS5600 port 1x4,TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical,,Hand,AS5600 I2C encoder on mux channel 0
+R21,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN pull-down
+R31,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,CS pull-up
+C11,1000uF 35V EEUFR1V102B,TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Hand / owned,Owned; as v1
+C21,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,12V local ceramic
+J12,Mini v1.0 / 15-hole socket,TrueSkate:SimpleFOC_Mini_v1.0,,Hand,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J22,MOTOR PHASES male 1x3,TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical,,Hand,
+J32,SM06B-SRSS-TB,TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,JLC,AS5048A SPI encoder; genuine JST
+J42,AS5600 port 1x4,TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical,,Hand,AS5600 I2C encoder on mux channel 1
+R22,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN pull-down
+R32,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,CS pull-up
+C12,1000uF 35V EEUFR1V102B,TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Hand / owned,Owned; as v1
+C22,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,12V local ceramic
+J13,Mini v1.0 / 15-hole socket,TrueSkate:SimpleFOC_Mini_v1.0,,Hand,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J23,MOTOR PHASES male 1x3,TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical,,Hand,
+J33,SM06B-SRSS-TB,TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,JLC,AS5048A SPI encoder; genuine JST
+J43,AS5600 port 1x4,TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical,,Hand,AS5600 I2C encoder on mux channel 2
+R23,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN pull-down
+R33,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,CS pull-up
+C13,1000uF 35V EEUFR1V102B,TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Hand / owned,Owned; as v1
+C23,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,12V local ceramic
+J14,Mini v1.0 / 15-hole socket,TrueSkate:SimpleFOC_Mini_v1.0,,Hand,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J24,MOTOR PHASES male 1x3,TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical,,Hand,
+J34,SM06B-SRSS-TB,TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,JLC,AS5048A SPI encoder; genuine JST
+J44,AS5600 port 1x4,TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical,,Hand,AS5600 I2C encoder on mux channel 3
+R24,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN pull-down
+R34,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,CS pull-up
+C14,1000uF 35V EEUFR1V102B,TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Hand / owned,Owned; as v1
+C24,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,12V local ceramic
+J15,Mini v1.0 / 15-hole socket,TrueSkate:SimpleFOC_Mini_v1.0,,Hand,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J25,MOTOR PHASES male 1x3,TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical,,Hand,
+J35,SM06B-SRSS-TB,TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,JLC,AS5048A SPI encoder; genuine JST
+J45,AS5600 port 1x4,TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical,,Hand,AS5600 I2C encoder on mux channel 4
+R25,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN pull-down
+R35,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,CS pull-up
+C15,1000uF 35V EEUFR1V102B,TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Hand / owned,Owned; as v1
+C25,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,12V local ceramic
+J16,Mini v1.0 / 15-hole socket,TrueSkate:SimpleFOC_Mini_v1.0,,Hand,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J26,MOTOR PHASES male 1x3,TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical,,Hand,
+J36,SM06B-SRSS-TB,TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,C160405,JLC,AS5048A SPI encoder; genuine JST
+J46,AS5600 port 1x4,TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical,,Hand,AS5600 I2C encoder on mux channel 5
+R26,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN pull-down
+R36,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,CS pull-up
+C16,1000uF 35V EEUFR1V102B,TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Hand / owned,Owned; as v1
+C26,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,12V local ceramic
+J5,12V INPUT + / -,"TrueSkate:Edge_TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,Hand,
+F1,Keystone 3557-2 ATO holder,TrueSkate:Keystone_3557-2_ATO,C352820,Hand,Fuse purchased separately
+J6,NC KILL SWITCH,TrueSkate:Edge_PinHeader_1x02_P2.54mm_Vertical,,Hand,
+R1,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,/OE pull-up
+U1,SN74HC125N,TrueSkate:Edge_DIP-14_W7.62mm,C2890,Hand,Kill buffer; as v1
+C1,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,Buffer bypass
+R41,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN command pull-down
+R42,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN command pull-down
+R43,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN command pull-down
+U2,SN74HC125N,TrueSkate:Edge_DIP-14_W7.62mm,C2890,Hand,Kill buffer; as v1
+C2,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,Buffer bypass
+R44,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN command pull-down
+R45,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN command pull-down
+R46,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,EN command pull-down
+Q1,IRF4905PBF,TrueSkate:Edge_TO-220-3_Vertical,C2564,Hand,As v1
+R2,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,Gate pull-down
+D1,1N4742A 12V,TrueSkate:Edge_D_DO-41_SOD81_P10.16mm_Horizontal,C2545,Hand,As v1
+R3,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,~1 mA LED current
+D2,KT-0603R red,TrueSkate:Edge_LED_0603_1608Metric,C2286,JLC,12V present
+U3,TCA9548APWR,TrueSkate:Edge_TSSOP-24_4.4x7.8mm_P0.65mm,C130026,JLC,TI TCA9548APWR
+C3,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,Mux bypass
+R4,10k 0603,TrueSkate:Edge_R_0603_1608Metric,C25804,JLC,/RESET pull-up
+R60,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R61,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R62,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R63,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R64,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R65,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R66,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R67,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R68,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R69,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R70,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R71,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R72,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R73,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R74,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R75,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R76,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+R77,4.7k 0603,TrueSkate:Edge_R_0603_1608Metric,C23162,JLC,I2C pull-up
+J9,Spare I2C ch6/ch7 1x6,TrueSkate:Edge_PinHeader_1x06_P2.54mm_Vertical,,Hand,Spare mux channels
+U4,74LVC2G07GW,TrueSkate:Edge_SOT-363_SC-70-6,C52140489,JLC,Nexperia dual open-drain buffer
+C4,100nF 50V X7R 0603,TrueSkate:Edge_C_0603_1608Metric,C14663,JLC,Buffer bypass
+R5,1k 0603,TrueSkate:Edge_R_0603_1608Metric,C21190,JLC,DATA pull-up
+R6,1k 0603,TrueSkate:Edge_R_0603_1608Metric,C21190,JLC,RX pull-up
+J7,STS3215 servo 5264-3P,TrueSkate:Edge_Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical,,Hand,"Molex Mini-SPOX compatible, e.g. LCSC C146133; hand-soldered"
+J8,STS3215 servo 5264-3P,TrueSkate:Edge_Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical,,Hand,"Molex Mini-SPOX compatible, e.g. LCSC C146133; hand-soldered"
+C7,1000uF 35V EEUFR1V102B,TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Hand,Servo bulk; same type as axis bulk

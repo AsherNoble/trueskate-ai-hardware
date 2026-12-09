@@ -1,0 +1,36 @@
+Reference,Value,Footprint,Example LCSC,Note
+J1,Teensy 4.1 FEMALE 1x24,Edge_PinSocket_1x24_P2.54mm_Vertical,,"Physical pin legend: GND,0,1,2,3,4,5,6,7,8,9,10,11,12,3V3,24,25,26,27,28,29,30,31,32"
+J2,Teensy 4.1 FEMALE 1x24,Edge_PinSocket_1x24_P2.54mm_Vertical,,"Physical pin legend: VIN,GND,3V3,23,22,21,20,19,18,17,16,15,14,13,GND,41,40,39,38,37,36,35,34,33"
+J11,Mini v1.0 / 15-hole socket,SimpleFOC_Mini_v1.0,,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J21,MOTOR PHASES male 1x3,Edge_PinHeader_1x03_P2.54mm_Vertical,,
+J41,AS5600 port 1x4,Edge_PinHeader_1x04_P2.54mm_Vertical,,AS5600 I2C encoder on mux channel 0
+C11,1000uF 35V EEUFR1V102B,Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Owned; as v1
+J12,Mini v1.0 / 15-hole socket,SimpleFOC_Mini_v1.0,,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J22,MOTOR PHASES male 1x3,Edge_PinHeader_1x03_P2.54mm_Vertical,,
+J42,AS5600 port 1x4,Edge_PinHeader_1x04_P2.54mm_Vertical,,AS5600 I2C encoder on mux channel 1
+C12,1000uF 35V EEUFR1V102B,Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Owned; as v1
+J13,Mini v1.0 / 15-hole socket,SimpleFOC_Mini_v1.0,,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J23,MOTOR PHASES male 1x3,Edge_PinHeader_1x03_P2.54mm_Vertical,,
+J43,AS5600 port 1x4,Edge_PinHeader_1x04_P2.54mm_Vertical,,AS5600 I2C encoder on mux channel 2
+C13,1000uF 35V EEUFR1V102B,Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Owned; as v1
+J14,Mini v1.0 / 15-hole socket,SimpleFOC_Mini_v1.0,,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J24,MOTOR PHASES male 1x3,Edge_PinHeader_1x03_P2.54mm_Vertical,,
+J44,AS5600 port 1x4,Edge_PinHeader_1x04_P2.54mm_Vertical,,AS5600 I2C encoder on mux channel 3
+C14,1000uF 35V EEUFR1V102B,Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Owned; as v1
+J15,Mini v1.0 / 15-hole socket,SimpleFOC_Mini_v1.0,,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J25,MOTOR PHASES male 1x3,Edge_PinHeader_1x03_P2.54mm_Vertical,,
+J45,AS5600 port 1x4,Edge_PinHeader_1x04_P2.54mm_Vertical,,AS5600 I2C encoder on mux channel 4
+C15,1000uF 35V EEUFR1V102B,Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Owned; as v1
+J16,Mini v1.0 / 15-hole socket,SimpleFOC_Mini_v1.0,,"Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1"
+J26,MOTOR PHASES male 1x3,Edge_PinHeader_1x03_P2.54mm_Vertical,,
+J46,AS5600 port 1x4,Edge_PinHeader_1x04_P2.54mm_Vertical,,AS5600 I2C encoder on mux channel 5
+C16,1000uF 35V EEUFR1V102B,Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Owned; as v1
+J5,12V INPUT + / -,"Edge_TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,
+F1,Keystone 3557-2 ATO holder,Keystone_3557-2_ATO,C352820,Fuse purchased separately
+J6,NC KILL SWITCH,Edge_PinHeader_1x02_P2.54mm_Vertical,,
+U1,SN74HC125N,Edge_DIP-14_W7.62mm,C2890,Kill buffer; as v1
+U2,SN74HC125N,Edge_DIP-14_W7.62mm,C2890,Kill buffer; as v1
+Q1,IRF4905PBF,Edge_TO-220-3_Vertical,C2564,As v1
+D1,1N4742A 12V,Edge_D_DO-41_SOD81_P10.16mm_Horizontal,C2545,As v1
+J9,Spare I2C ch6/ch7 1x6,Edge_PinHeader_1x06_P2.54mm_Vertical,,Spare mux channels
+C7,1000uF 35V EEUFR1V102B,Edge_CP_Radial_D12.5mm_P5.00mm,C128476,Servo bulk; same type as axis bulk

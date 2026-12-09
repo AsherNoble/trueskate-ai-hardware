@@ -1,0 +1,92 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T22:59:37",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697",
+            "violations": []
+        },
+        {
+            "path": "/01 / USB-powered Teensy sockets/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/626185a2-ce5b-522f-bb47-119e4fe724df",
+            "violations": []
+        },
+        {
+            "path": "/02 / A1: index_curl_1/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/88851242-6c91-5cbc-b746-cfe9f59b6dc1",
+            "violations": []
+        },
+        {
+            "path": "/03 / A2: index_curl_2/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/d3ecf84f-8164-52f2-9ba8-ffb091e9a5de",
+            "violations": []
+        },
+        {
+            "path": "/04 / A3: index_splay/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/6192d45b-622d-519e-84c8-b45ec131237a",
+            "violations": []
+        },
+        {
+            "path": "/05 / A4: middle_curl_1/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/28622058-093f-59fb-9f22-3e26028e0df5",
+            "violations": []
+        },
+        {
+            "path": "/06 / A5: middle_curl_2/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/fee8d703-d66e-517e-be9f-5d77d11a4a52",
+            "violations": []
+        },
+        {
+            "path": "/07 / A6: middle_splay/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/9025b475-b627-549c-bc65-34e86417e026",
+            "violations": []
+        },
+        {
+            "path": "/08 / Power and hardware kill/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/065dd3e6-2a96-51b4-8fb1-f00c166433ec",
+            "violations": []
+        },
+        {
+            "path": "/09 / Fused reverse-polarity protection/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/2a40ff64-e84c-5000-9877-1663a3551733",
+            "violations": []
+        },
+        {
+            "path": "/10 / AS5600 I2C mux/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/23e0c9d4-56c8-5dcf-95e3-4a08c11ff67d",
+            "violations": []
+        },
+        {
+            "path": "/11 / STS3215 wrist bus/",
+            "uuid_path": "/7127b250-3c52-5635-8502-ac6ceb30e697/cd0858b8-0661-59b6-9753-8dd4d9feb50c",
+            "violations": []
+        }
+    ],
+    "source": "tsai-foc6-v2.kicad_sch"
+}

@@ -1,0 +1,12 @@
+{
+  "source_pcb_sha256": "7490cad1b87d7f40e219238d094388dbcec2c21cc03e4aa0c1bdbf702b3a66a1",
+  "geometry": "v2 carrier; exact tagged Mini outline/contact placement (v1 geometry)",
+  "simplifications": [
+    "Mini component bodies and locations illustrative",
+    "Teensy PCB and header placement dimensioned; card illustrative",
+    "module seating heights illustrative",
+    "holder and unmarked fuse simplified envelopes",
+    "cables are pigtails cut short past the board edge; colours and routing illustrative",
+    "SPOX servo header modelled as a box (library model missing)"
+  ]
+}
