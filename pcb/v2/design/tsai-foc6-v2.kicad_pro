@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "filename": "tsai-foc6-v2.kicad_pro",
+    "version": 3
+  },
+  "board": {
+    "design_settings": {
+      "meta": {
+        "version": 2
+      },
+      "rules": {
+        "min_clearance": 0.2,
+        "min_track_width": 0.2,
+        "min_via_diameter": 0.65,
+        "min_through_hole_diameter": 0.3,
+        "min_via_annular_width": 0.15,
+        "min_copper_edge_clearance": 0.5,
+        "min_hole_clearance": 0.3,
+        "min_hole_to_hole": 0.45,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1,
+        "min_text_thickness": 0.15
+      },
+      "rule_severities": {
+        "missing_courtyard": "warning",
+        "track_not_centered_on_via": "warning",
+        "tuning_profile_track_geometries": "warning",
+        "footprint_filters_mismatch": "warning",
+        "footprint_type_mismatch": "warning"
+      },
+      "drc_exclusions": []
+    }
+  },
+  "net_settings": {
+    "meta": {
+      "version": 5
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.7,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      }
+    ]
+  }
+}

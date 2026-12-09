@@ -1,0 +1,3137 @@
+[
+  {
+    "ref": "J1",
+    "value": "Teensy 4.1 FEMALE 1x24",
+    "fp": "TrueSkate:Edge_PinSocket_1x24_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "nets": [
+      "GND",
+      "A4_PWM2",
+      null,
+      "A2_PWM1",
+      "A5_PWM1",
+      "A1_PWM1",
+      "A1_PWM2",
+      "A1_PWM3",
+      "A3_PWM1",
+      "A6_PWM1",
+      "A6_PWM2",
+      null,
+      "SPI_MOSI",
+      "SPI_MISO",
+      "3V3",
+      "A4_PWM1",
+      "A4_PWM3",
+      "A1_CS",
+      "A2_CS",
+      "A6_PWM3",
+      "A3_PWM3",
+      "A5_EN_CMD",
+      "A6_EN_CMD",
+      "A3_CS"
+    ],
+    "page": "controller",
+    "sch": [
+      65,
+      85
+    ],
+    "pcb": [
+      1.97,
+      87.62,
+      90
+    ],
+    "note": "Physical pin legend: GND,0,1,2,3,4,5,6,7,8,9,10,11,12,3V3,24,25,26,27,28,29,30,31,32",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J2",
+    "value": "Teensy 4.1 FEMALE 1x24",
+    "fp": "TrueSkate:Edge_PinSocket_1x24_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "nets": [
+      null,
+      "GND",
+      "3V3",
+      "A2_PWM3",
+      "A2_PWM2",
+      "A4_EN_CMD",
+      "A3_EN_CMD",
+      "I2C_SCL",
+      "I2C_SDA",
+      "A2_EN_CMD",
+      "A1_EN_CMD",
+      null,
+      null,
+      "SPI_SCK",
+      "GND",
+      null,
+      "A6_CS",
+      "A5_CS",
+      "A4_CS",
+      "A5_PWM3",
+      "A3_PWM2",
+      "WRIST_TX",
+      "WRIST_RX",
+      "A5_PWM2"
+    ],
+    "page": "controller",
+    "sch": [
+      190,
+      85
+    ],
+    "pcb": [
+      1.97,
+      72.38,
+      90
+    ],
+    "note": "Physical pin legend: VIN,GND,3V3,23,22,21,20,19,18,17,16,15,14,13,GND,41,40,39,38,37,36,35,34,33",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J11",
+    "value": "Mini v1.0 / 15-hole socket",
+    "fp": "TrueSkate:SimpleFOC_Mini_v1.0",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "P1",
+      "P2",
+      "P3",
+      "GND",
+      "VIN"
+    ],
+    "nets": [
+      "GND",
+      null,
+      "A1_PWM1",
+      "GND",
+      "A1_PWM2",
+      null,
+      "A1_PWM3",
+      null,
+      "A1_EN",
+      null,
+      "A1_PH3",
+      "A1_PH2",
+      "A1_PH1",
+      "GND",
+      "12V_FUSED"
+    ],
+    "page": "axis1",
+    "sch": [
+      70,
+      65
+    ],
+    "pcb": [
+      13,
+      147,
+      90
+    ],
+    "note": "Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J21",
+    "value": "MOTOR PHASES male 1x3",
+    "fp": "TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "A1_PH1",
+      "A1_PH2",
+      "A1_PH3"
+    ],
+    "page": "axis1",
+    "sch": [
+      190,
+      45
+    ],
+    "pcb": [
+      27.42,
+      157,
+      90
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J31",
+    "value": "SM06B-SRSS-TB",
+    "fp": "TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "MP"
+    ],
+    "nets": [
+      "SPI_SCK",
+      "SPI_MISO",
+      "SPI_MOSI",
+      "A1_CS",
+      "3V3",
+      "GND",
+      "GND"
+    ],
+    "page": "axis1",
+    "sch": [
+      190,
+      90
+    ],
+    "pcb": [
+      17,
+      156.7,
+      0
+    ],
+    "note": "AS5048A SPI encoder; genuine JST",
+    "lcsc": "C160405",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J41",
+    "value": "AS5600 port 1x4",
+    "fp": "TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "nets": [
+      "GND",
+      "3V3",
+      "MUX_SD0",
+      "MUX_SC0"
+    ],
+    "page": "axis1",
+    "sch": [
+      190,
+      130
+    ],
+    "pcb": [
+      10,
+      157,
+      270
+    ],
+    "note": "AS5600 I2C encoder on mux channel 0",
+    "lcsc": "",
+    "assembly": "Hand",
+    "pin_names": [
+      "GND",
+      "3V3",
+      "SDA",
+      "SCL"
+    ]
+  },
+  {
+    "ref": "R21",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A1_EN",
+      "GND"
+    ],
+    "page": "axis1",
+    "sch": [
+      70,
+      120
+    ],
+    "pcb": [
+      32,
+      123.5,
+      90
+    ],
+    "note": "EN pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R31",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A1_CS",
+      "3V3"
+    ],
+    "page": "axis1",
+    "sch": [
+      190,
+      185
+    ],
+    "pcb": [
+      9,
+      123,
+      90
+    ],
+    "note": "CS pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "C11",
+    "value": "1000uF 35V EEUFR1V102B",
+    "fp": "TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis1",
+    "sch": [
+      70,
+      155
+    ],
+    "pcb": [
+      21.5,
+      118.5,
+      180
+    ],
+    "note": "Owned; as v1",
+    "lcsc": "C128476",
+    "assembly": "Hand / owned"
+  },
+  {
+    "ref": "C21",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis1",
+    "sch": [
+      190,
+      155
+    ],
+    "pcb": [
+      29,
+      123,
+      0
+    ],
+    "note": "12V local ceramic",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J12",
+    "value": "Mini v1.0 / 15-hole socket",
+    "fp": "TrueSkate:SimpleFOC_Mini_v1.0",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "P1",
+      "P2",
+      "P3",
+      "GND",
+      "VIN"
+    ],
+    "nets": [
+      "GND",
+      null,
+      "A2_PWM1",
+      "GND",
+      "A2_PWM2",
+      null,
+      "A2_PWM3",
+      null,
+      "A2_EN",
+      null,
+      "A2_PH3",
+      "A2_PH2",
+      "A2_PH1",
+      "GND",
+      "12V_FUSED"
+    ],
+    "page": "axis2",
+    "sch": [
+      70,
+      65
+    ],
+    "pcb": [
+      29,
+      13,
+      270
+    ],
+    "note": "Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J22",
+    "value": "MOTOR PHASES male 1x3",
+    "fp": "TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "A2_PH1",
+      "A2_PH2",
+      "A2_PH3"
+    ],
+    "page": "axis2",
+    "sch": [
+      190,
+      45
+    ],
+    "pcb": [
+      14.58,
+      3,
+      270
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J32",
+    "value": "SM06B-SRSS-TB",
+    "fp": "TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "MP"
+    ],
+    "nets": [
+      "SPI_SCK",
+      "SPI_MISO",
+      "SPI_MOSI",
+      "A2_CS",
+      "3V3",
+      "GND",
+      "GND"
+    ],
+    "page": "axis2",
+    "sch": [
+      190,
+      90
+    ],
+    "pcb": [
+      25,
+      3.3,
+      180
+    ],
+    "note": "AS5048A SPI encoder; genuine JST",
+    "lcsc": "C160405",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J42",
+    "value": "AS5600 port 1x4",
+    "fp": "TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "nets": [
+      "GND",
+      "3V3",
+      "MUX_SD1",
+      "MUX_SC1"
+    ],
+    "page": "axis2",
+    "sch": [
+      190,
+      130
+    ],
+    "pcb": [
+      32,
+      3,
+      90
+    ],
+    "note": "AS5600 I2C encoder on mux channel 1",
+    "lcsc": "",
+    "assembly": "Hand",
+    "pin_names": [
+      "GND",
+      "3V3",
+      "SDA",
+      "SCL"
+    ]
+  },
+  {
+    "ref": "R22",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A2_EN",
+      "GND"
+    ],
+    "page": "axis2",
+    "sch": [
+      70,
+      120
+    ],
+    "pcb": [
+      10,
+      36.5,
+      270
+    ],
+    "note": "EN pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R32",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A2_CS",
+      "3V3"
+    ],
+    "page": "axis2",
+    "sch": [
+      190,
+      185
+    ],
+    "pcb": [
+      33,
+      37,
+      270
+    ],
+    "note": "CS pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "C12",
+    "value": "1000uF 35V EEUFR1V102B",
+    "fp": "TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis2",
+    "sch": [
+      70,
+      155
+    ],
+    "pcb": [
+      20.5,
+      41.5,
+      0
+    ],
+    "note": "Owned; as v1",
+    "lcsc": "C128476",
+    "assembly": "Hand / owned"
+  },
+  {
+    "ref": "C22",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis2",
+    "sch": [
+      190,
+      155
+    ],
+    "pcb": [
+      13,
+      37,
+      180
+    ],
+    "note": "12V local ceramic",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J13",
+    "value": "Mini v1.0 / 15-hole socket",
+    "fp": "TrueSkate:SimpleFOC_Mini_v1.0",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "P1",
+      "P2",
+      "P3",
+      "GND",
+      "VIN"
+    ],
+    "nets": [
+      "GND",
+      null,
+      "A3_PWM1",
+      "GND",
+      "A3_PWM2",
+      null,
+      "A3_PWM3",
+      null,
+      "A3_EN",
+      null,
+      "A3_PH3",
+      "A3_PH2",
+      "A3_PH1",
+      "GND",
+      "12V_FUSED"
+    ],
+    "page": "axis3",
+    "sch": [
+      70,
+      65
+    ],
+    "pcb": [
+      64,
+      13,
+      270
+    ],
+    "note": "Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J23",
+    "value": "MOTOR PHASES male 1x3",
+    "fp": "TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "A3_PH1",
+      "A3_PH2",
+      "A3_PH3"
+    ],
+    "page": "axis3",
+    "sch": [
+      190,
+      45
+    ],
+    "pcb": [
+      49.58,
+      3,
+      270
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J33",
+    "value": "SM06B-SRSS-TB",
+    "fp": "TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "MP"
+    ],
+    "nets": [
+      "SPI_SCK",
+      "SPI_MISO",
+      "SPI_MOSI",
+      "A3_CS",
+      "3V3",
+      "GND",
+      "GND"
+    ],
+    "page": "axis3",
+    "sch": [
+      190,
+      90
+    ],
+    "pcb": [
+      60,
+      3.3,
+      180
+    ],
+    "note": "AS5048A SPI encoder; genuine JST",
+    "lcsc": "C160405",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J43",
+    "value": "AS5600 port 1x4",
+    "fp": "TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "nets": [
+      "GND",
+      "3V3",
+      "MUX_SD2",
+      "MUX_SC2"
+    ],
+    "page": "axis3",
+    "sch": [
+      190,
+      130
+    ],
+    "pcb": [
+      67,
+      3,
+      90
+    ],
+    "note": "AS5600 I2C encoder on mux channel 2",
+    "lcsc": "",
+    "assembly": "Hand",
+    "pin_names": [
+      "GND",
+      "3V3",
+      "SDA",
+      "SCL"
+    ]
+  },
+  {
+    "ref": "R23",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A3_EN",
+      "GND"
+    ],
+    "page": "axis3",
+    "sch": [
+      70,
+      120
+    ],
+    "pcb": [
+      45,
+      36.5,
+      270
+    ],
+    "note": "EN pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R33",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A3_CS",
+      "3V3"
+    ],
+    "page": "axis3",
+    "sch": [
+      190,
+      185
+    ],
+    "pcb": [
+      68,
+      37,
+      270
+    ],
+    "note": "CS pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "C13",
+    "value": "1000uF 35V EEUFR1V102B",
+    "fp": "TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis3",
+    "sch": [
+      70,
+      155
+    ],
+    "pcb": [
+      55.5,
+      41.5,
+      0
+    ],
+    "note": "Owned; as v1",
+    "lcsc": "C128476",
+    "assembly": "Hand / owned"
+  },
+  {
+    "ref": "C23",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis3",
+    "sch": [
+      190,
+      155
+    ],
+    "pcb": [
+      48,
+      37,
+      180
+    ],
+    "note": "12V local ceramic",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J14",
+    "value": "Mini v1.0 / 15-hole socket",
+    "fp": "TrueSkate:SimpleFOC_Mini_v1.0",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "P1",
+      "P2",
+      "P3",
+      "GND",
+      "VIN"
+    ],
+    "nets": [
+      "GND",
+      null,
+      "A4_PWM1",
+      "GND",
+      "A4_PWM2",
+      null,
+      "A4_PWM3",
+      null,
+      "A4_EN",
+      null,
+      "A4_PH3",
+      "A4_PH2",
+      "A4_PH1",
+      "GND",
+      "12V_FUSED"
+    ],
+    "page": "axis4",
+    "sch": [
+      70,
+      65
+    ],
+    "pcb": [
+      48,
+      147,
+      90
+    ],
+    "note": "Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J24",
+    "value": "MOTOR PHASES male 1x3",
+    "fp": "TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "A4_PH1",
+      "A4_PH2",
+      "A4_PH3"
+    ],
+    "page": "axis4",
+    "sch": [
+      190,
+      45
+    ],
+    "pcb": [
+      62.42,
+      157,
+      90
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J34",
+    "value": "SM06B-SRSS-TB",
+    "fp": "TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "MP"
+    ],
+    "nets": [
+      "SPI_SCK",
+      "SPI_MISO",
+      "SPI_MOSI",
+      "A4_CS",
+      "3V3",
+      "GND",
+      "GND"
+    ],
+    "page": "axis4",
+    "sch": [
+      190,
+      90
+    ],
+    "pcb": [
+      52,
+      156.7,
+      0
+    ],
+    "note": "AS5048A SPI encoder; genuine JST",
+    "lcsc": "C160405",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J44",
+    "value": "AS5600 port 1x4",
+    "fp": "TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "nets": [
+      "GND",
+      "3V3",
+      "MUX_SD3",
+      "MUX_SC3"
+    ],
+    "page": "axis4",
+    "sch": [
+      190,
+      130
+    ],
+    "pcb": [
+      45,
+      157,
+      270
+    ],
+    "note": "AS5600 I2C encoder on mux channel 3",
+    "lcsc": "",
+    "assembly": "Hand",
+    "pin_names": [
+      "GND",
+      "3V3",
+      "SDA",
+      "SCL"
+    ]
+  },
+  {
+    "ref": "R24",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A4_EN",
+      "GND"
+    ],
+    "page": "axis4",
+    "sch": [
+      70,
+      120
+    ],
+    "pcb": [
+      67,
+      123.5,
+      90
+    ],
+    "note": "EN pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R34",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A4_CS",
+      "3V3"
+    ],
+    "page": "axis4",
+    "sch": [
+      190,
+      185
+    ],
+    "pcb": [
+      44,
+      123,
+      90
+    ],
+    "note": "CS pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "C14",
+    "value": "1000uF 35V EEUFR1V102B",
+    "fp": "TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis4",
+    "sch": [
+      70,
+      155
+    ],
+    "pcb": [
+      56.5,
+      118.5,
+      180
+    ],
+    "note": "Owned; as v1",
+    "lcsc": "C128476",
+    "assembly": "Hand / owned"
+  },
+  {
+    "ref": "C24",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis4",
+    "sch": [
+      190,
+      155
+    ],
+    "pcb": [
+      64,
+      123,
+      0
+    ],
+    "note": "12V local ceramic",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J15",
+    "value": "Mini v1.0 / 15-hole socket",
+    "fp": "TrueSkate:SimpleFOC_Mini_v1.0",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "P1",
+      "P2",
+      "P3",
+      "GND",
+      "VIN"
+    ],
+    "nets": [
+      "GND",
+      null,
+      "A5_PWM1",
+      "GND",
+      "A5_PWM2",
+      null,
+      "A5_PWM3",
+      null,
+      "A5_EN",
+      null,
+      "A5_PH3",
+      "A5_PH2",
+      "A5_PH1",
+      "GND",
+      "12V_FUSED"
+    ],
+    "page": "axis5",
+    "sch": [
+      70,
+      65
+    ],
+    "pcb": [
+      99,
+      13,
+      270
+    ],
+    "note": "Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J25",
+    "value": "MOTOR PHASES male 1x3",
+    "fp": "TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "A5_PH1",
+      "A5_PH2",
+      "A5_PH3"
+    ],
+    "page": "axis5",
+    "sch": [
+      190,
+      45
+    ],
+    "pcb": [
+      84.58,
+      3,
+      270
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J35",
+    "value": "SM06B-SRSS-TB",
+    "fp": "TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "MP"
+    ],
+    "nets": [
+      "SPI_SCK",
+      "SPI_MISO",
+      "SPI_MOSI",
+      "A5_CS",
+      "3V3",
+      "GND",
+      "GND"
+    ],
+    "page": "axis5",
+    "sch": [
+      190,
+      90
+    ],
+    "pcb": [
+      95,
+      3.3,
+      180
+    ],
+    "note": "AS5048A SPI encoder; genuine JST",
+    "lcsc": "C160405",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J45",
+    "value": "AS5600 port 1x4",
+    "fp": "TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "nets": [
+      "GND",
+      "3V3",
+      "MUX_SD4",
+      "MUX_SC4"
+    ],
+    "page": "axis5",
+    "sch": [
+      190,
+      130
+    ],
+    "pcb": [
+      102,
+      3,
+      90
+    ],
+    "note": "AS5600 I2C encoder on mux channel 4",
+    "lcsc": "",
+    "assembly": "Hand",
+    "pin_names": [
+      "GND",
+      "3V3",
+      "SDA",
+      "SCL"
+    ]
+  },
+  {
+    "ref": "R25",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A5_EN",
+      "GND"
+    ],
+    "page": "axis5",
+    "sch": [
+      70,
+      120
+    ],
+    "pcb": [
+      80,
+      36.5,
+      270
+    ],
+    "note": "EN pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R35",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A5_CS",
+      "3V3"
+    ],
+    "page": "axis5",
+    "sch": [
+      190,
+      185
+    ],
+    "pcb": [
+      103,
+      37,
+      270
+    ],
+    "note": "CS pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "C15",
+    "value": "1000uF 35V EEUFR1V102B",
+    "fp": "TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis5",
+    "sch": [
+      70,
+      155
+    ],
+    "pcb": [
+      90.5,
+      41.5,
+      0
+    ],
+    "note": "Owned; as v1",
+    "lcsc": "C128476",
+    "assembly": "Hand / owned"
+  },
+  {
+    "ref": "C25",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis5",
+    "sch": [
+      190,
+      155
+    ],
+    "pcb": [
+      83,
+      37,
+      180
+    ],
+    "note": "12V local ceramic",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J16",
+    "value": "Mini v1.0 / 15-hole socket",
+    "fp": "TrueSkate:SimpleFOC_Mini_v1.0",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "P1",
+      "P2",
+      "P3",
+      "GND",
+      "VIN"
+    ],
+    "nets": [
+      "GND",
+      null,
+      "A6_PWM1",
+      "GND",
+      "A6_PWM2",
+      null,
+      "A6_PWM3",
+      null,
+      "A6_EN",
+      null,
+      "A6_PH3",
+      "A6_PH2",
+      "A6_PH1",
+      "GND",
+      "12V_FUSED"
+    ],
+    "page": "axis6",
+    "sch": [
+      70,
+      65
+    ],
+    "pcb": [
+      83,
+      147,
+      90
+    ],
+    "note": "Female 2x5 + 1x3 sockets, two >=3A receptacles; as v1",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J26",
+    "value": "MOTOR PHASES male 1x3",
+    "fp": "TrueSkate:Edge_PinHeader_1x03_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "A6_PH1",
+      "A6_PH2",
+      "A6_PH3"
+    ],
+    "page": "axis6",
+    "sch": [
+      190,
+      45
+    ],
+    "pcb": [
+      97.42,
+      157,
+      90
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J36",
+    "value": "SM06B-SRSS-TB",
+    "fp": "TrueSkate:Edge_JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "MP"
+    ],
+    "nets": [
+      "SPI_SCK",
+      "SPI_MISO",
+      "SPI_MOSI",
+      "A6_CS",
+      "3V3",
+      "GND",
+      "GND"
+    ],
+    "page": "axis6",
+    "sch": [
+      190,
+      90
+    ],
+    "pcb": [
+      87,
+      156.7,
+      0
+    ],
+    "note": "AS5048A SPI encoder; genuine JST",
+    "lcsc": "C160405",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J46",
+    "value": "AS5600 port 1x4",
+    "fp": "TrueSkate:Edge_PinHeader_1x04_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "nets": [
+      "GND",
+      "3V3",
+      "MUX_SD5",
+      "MUX_SC5"
+    ],
+    "page": "axis6",
+    "sch": [
+      190,
+      130
+    ],
+    "pcb": [
+      80,
+      157,
+      270
+    ],
+    "note": "AS5600 I2C encoder on mux channel 5",
+    "lcsc": "",
+    "assembly": "Hand",
+    "pin_names": [
+      "GND",
+      "3V3",
+      "SDA",
+      "SCL"
+    ]
+  },
+  {
+    "ref": "R26",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A6_EN",
+      "GND"
+    ],
+    "page": "axis6",
+    "sch": [
+      70,
+      120
+    ],
+    "pcb": [
+      102,
+      123.5,
+      90
+    ],
+    "note": "EN pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R36",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A6_CS",
+      "3V3"
+    ],
+    "page": "axis6",
+    "sch": [
+      190,
+      185
+    ],
+    "pcb": [
+      79,
+      123,
+      90
+    ],
+    "note": "CS pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "C16",
+    "value": "1000uF 35V EEUFR1V102B",
+    "fp": "TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis6",
+    "sch": [
+      70,
+      155
+    ],
+    "pcb": [
+      91.5,
+      118.5,
+      180
+    ],
+    "note": "Owned; as v1",
+    "lcsc": "C128476",
+    "assembly": "Hand / owned"
+  },
+  {
+    "ref": "C26",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "axis6",
+    "sch": [
+      190,
+      155
+    ],
+    "pcb": [
+      99,
+      123,
+      0
+    ],
+    "note": "12V local ceramic",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J5",
+    "value": "12V INPUT + / -",
+    "fp": "TrueSkate:Edge_TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_IN",
+      "GND"
+    ],
+    "page": "power",
+    "sch": [
+      60,
+      55
+    ],
+    "pcb": [
+      165,
+      56,
+      90
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "F1",
+    "value": "Keystone 3557-2 ATO holder",
+    "fp": "TrueSkate:Keystone_3557-2_ATO",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_IN",
+      "12V_PREPOL"
+    ],
+    "page": "power",
+    "sch": [
+      190,
+      55
+    ],
+    "pcb": [
+      135,
+      42,
+      90
+    ],
+    "note": "Fuse purchased separately",
+    "lcsc": "C352820",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "J6",
+    "value": "NC KILL SWITCH",
+    "fp": "TrueSkate:Edge_PinHeader_1x02_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "EN_DISABLE",
+      "GND"
+    ],
+    "page": "power",
+    "sch": [
+      60,
+      85
+    ],
+    "pcb": [
+      166,
+      92,
+      0
+    ],
+    "note": "",
+    "lcsc": "",
+    "assembly": "Hand"
+  },
+  {
+    "ref": "R1",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "EN_DISABLE",
+      "3V3"
+    ],
+    "page": "power",
+    "sch": [
+      190,
+      85
+    ],
+    "pcb": [
+      150,
+      70,
+      90
+    ],
+    "note": "/OE pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "U1",
+    "value": "SN74HC125N",
+    "fp": "TrueSkate:Edge_DIP-14_W7.62mm",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "nets": [
+      "EN_DISABLE",
+      "A1_EN_CMD",
+      "A1_EN",
+      "EN_DISABLE",
+      "A2_EN_CMD",
+      "A2_EN",
+      "GND",
+      "A3_EN",
+      "A3_EN_CMD",
+      "EN_DISABLE",
+      null,
+      "GND",
+      "3V3",
+      "3V3"
+    ],
+    "page": "power",
+    "sch": [
+      60,
+      135
+    ],
+    "pcb": [
+      122,
+      65,
+      0
+    ],
+    "note": "Kill buffer; as v1",
+    "lcsc": "C2890",
+    "assembly": "Hand",
+    "pin_names": [
+      "/1OE",
+      "1A",
+      "1Y",
+      "/2OE",
+      "2A",
+      "2Y",
+      "GND",
+      "3Y",
+      "3A",
+      "/3OE",
+      "4Y",
+      "4A",
+      "/4OE",
+      "VCC"
+    ]
+  },
+  {
+    "ref": "C1",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "3V3",
+      "GND"
+    ],
+    "page": "power",
+    "sch": [
+      60,
+      175
+    ],
+    "pcb": [
+      125.8,
+      61.5,
+      0
+    ],
+    "note": "Buffer bypass",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R41",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A1_EN_CMD",
+      "GND"
+    ],
+    "page": "controller",
+    "sch": [
+      65,
+      145
+    ],
+    "pcb": [
+      120,
+      85,
+      90
+    ],
+    "note": "EN command pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R42",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A2_EN_CMD",
+      "GND"
+    ],
+    "page": "controller",
+    "sch": [
+      65,
+      170
+    ],
+    "pcb": [
+      123,
+      85,
+      90
+    ],
+    "note": "EN command pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R43",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A3_EN_CMD",
+      "GND"
+    ],
+    "page": "controller",
+    "sch": [
+      65,
+      195
+    ],
+    "pcb": [
+      126,
+      85,
+      90
+    ],
+    "note": "EN command pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "U2",
+    "value": "SN74HC125N",
+    "fp": "TrueSkate:Edge_DIP-14_W7.62mm",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "nets": [
+      "EN_DISABLE",
+      "A4_EN_CMD",
+      "A4_EN",
+      "EN_DISABLE",
+      "A5_EN_CMD",
+      "A5_EN",
+      "GND",
+      "A6_EN",
+      "A6_EN_CMD",
+      "EN_DISABLE",
+      null,
+      "GND",
+      "3V3",
+      "3V3"
+    ],
+    "page": "power",
+    "sch": [
+      190,
+      135
+    ],
+    "pcb": [
+      137,
+      65,
+      0
+    ],
+    "note": "Kill buffer; as v1",
+    "lcsc": "C2890",
+    "assembly": "Hand",
+    "pin_names": [
+      "/1OE",
+      "1A",
+      "1Y",
+      "/2OE",
+      "2A",
+      "2Y",
+      "GND",
+      "3Y",
+      "3A",
+      "/3OE",
+      "4Y",
+      "4A",
+      "/4OE",
+      "VCC"
+    ]
+  },
+  {
+    "ref": "C2",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "3V3",
+      "GND"
+    ],
+    "page": "power",
+    "sch": [
+      190,
+      175
+    ],
+    "pcb": [
+      140.8,
+      61.5,
+      0
+    ],
+    "note": "Buffer bypass",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R44",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A4_EN_CMD",
+      "GND"
+    ],
+    "page": "controller",
+    "sch": [
+      190,
+      145
+    ],
+    "pcb": [
+      135,
+      85,
+      90
+    ],
+    "note": "EN command pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R45",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A5_EN_CMD",
+      "GND"
+    ],
+    "page": "controller",
+    "sch": [
+      190,
+      170
+    ],
+    "pcb": [
+      138,
+      85,
+      90
+    ],
+    "note": "EN command pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R46",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "A6_EN_CMD",
+      "GND"
+    ],
+    "page": "controller",
+    "sch": [
+      190,
+      195
+    ],
+    "pcb": [
+      141,
+      85,
+      90
+    ],
+    "note": "EN command pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "Q1",
+    "value": "IRF4905PBF",
+    "fp": "TrueSkate:Edge_TO-220-3_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "POL_GATE",
+      "12V_PREPOL",
+      "12V_FUSED"
+    ],
+    "page": "protection",
+    "sch": [
+      70,
+      60
+    ],
+    "pcb": [
+      126,
+      24,
+      90
+    ],
+    "note": "As v1",
+    "lcsc": "C2564",
+    "assembly": "Hand",
+    "pin_names": [
+      "G",
+      "D / tab",
+      "S"
+    ]
+  },
+  {
+    "ref": "R2",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "POL_GATE",
+      "GND"
+    ],
+    "page": "protection",
+    "sch": [
+      70,
+      110
+    ],
+    "pcb": [
+      122,
+      32,
+      270
+    ],
+    "note": "Gate pull-down",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "D1",
+    "value": "1N4742A 12V",
+    "fp": "TrueSkate:Edge_D_DO-41_SOD81_P10.16mm_Horizontal",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "POL_GATE"
+    ],
+    "page": "protection",
+    "sch": [
+      190,
+      110
+    ],
+    "pcb": [
+      120,
+      9,
+      0
+    ],
+    "note": "As v1",
+    "lcsc": "C2545",
+    "assembly": "Hand",
+    "pin_names": [
+      "K / source",
+      "A / gate"
+    ]
+  },
+  {
+    "ref": "R3",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "LED_12V"
+    ],
+    "page": "protection",
+    "sch": [
+      70,
+      160
+    ],
+    "pcb": [
+      159.5,
+      106,
+      0
+    ],
+    "note": "~1 mA LED current",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "D2",
+    "value": "KT-0603R red",
+    "fp": "TrueSkate:Edge_LED_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "GND",
+      "LED_12V"
+    ],
+    "page": "protection",
+    "sch": [
+      190,
+      160
+    ],
+    "pcb": [
+      163,
+      106,
+      180
+    ],
+    "note": "12V present",
+    "lcsc": "C2286",
+    "assembly": "JLC",
+    "pin_names": [
+      "K",
+      "A"
+    ]
+  },
+  {
+    "ref": "U3",
+    "value": "TCA9548APWR",
+    "fp": "TrueSkate:Edge_TSSOP-24_4.4x7.8mm_P0.65mm",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "nets": [
+      "GND",
+      "GND",
+      "MUX_RESET",
+      "MUX_SD0",
+      "MUX_SC0",
+      "MUX_SD1",
+      "MUX_SC1",
+      "MUX_SD2",
+      "MUX_SC2",
+      "MUX_SD3",
+      "MUX_SC3",
+      "GND",
+      "MUX_SD4",
+      "MUX_SC4",
+      "MUX_SD5",
+      "MUX_SC5",
+      "MUX_SD6",
+      "MUX_SC6",
+      "MUX_SD7",
+      "MUX_SC7",
+      "GND",
+      "I2C_SCL",
+      "I2C_SDA",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      130,
+      100
+    ],
+    "pcb": [
+      93,
+      80,
+      0
+    ],
+    "note": "TI TCA9548APWR",
+    "lcsc": "C130026",
+    "assembly": "JLC",
+    "pin_names": [
+      "A0",
+      "A1",
+      "/RESET",
+      "SD0",
+      "SC0",
+      "SD1",
+      "SC1",
+      "SD2",
+      "SC2",
+      "SD3",
+      "SC3",
+      "GND",
+      "SD4",
+      "SC4",
+      "SD5",
+      "SC5",
+      "SD6",
+      "SC6",
+      "SD7",
+      "SC7",
+      "A2",
+      "SCL",
+      "SDA",
+      "VCC"
+    ]
+  },
+  {
+    "ref": "C3",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "3V3",
+      "GND"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      150
+    ],
+    "pcb": [
+      99,
+      75,
+      0
+    ],
+    "note": "Mux bypass",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R4",
+    "value": "10k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_RESET",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      150
+    ],
+    "pcb": [
+      99,
+      85,
+      0
+    ],
+    "note": "/RESET pull-up",
+    "lcsc": "C25804",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R60",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "I2C_SDA",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      30
+    ],
+    "pcb": [
+      82.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R61",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "I2C_SCL",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      30
+    ],
+    "pcb": [
+      84.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R62",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD0",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      42
+    ],
+    "pcb": [
+      82.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R63",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC0",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      42
+    ],
+    "pcb": [
+      84.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R64",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD1",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      54
+    ],
+    "pcb": [
+      86.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R65",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC1",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      54
+    ],
+    "pcb": [
+      88.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R66",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD2",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      66
+    ],
+    "pcb": [
+      86.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R67",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC2",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      66
+    ],
+    "pcb": [
+      88.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R68",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD3",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      78
+    ],
+    "pcb": [
+      90.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R69",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC3",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      78
+    ],
+    "pcb": [
+      92.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R70",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD4",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      90
+    ],
+    "pcb": [
+      90.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R71",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC4",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      90
+    ],
+    "pcb": [
+      92.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R72",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD5",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      102
+    ],
+    "pcb": [
+      94.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R73",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC5",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      102
+    ],
+    "pcb": [
+      96.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R74",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD6",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      114
+    ],
+    "pcb": [
+      94.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R75",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC6",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      114
+    ],
+    "pcb": [
+      96.0,
+      92,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R76",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SD7",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      25,
+      126
+    ],
+    "pcb": [
+      98.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R77",
+    "value": "4.7k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "MUX_SC7",
+      "3V3"
+    ],
+    "page": "mux",
+    "sch": [
+      65,
+      126
+    ],
+    "pcb": [
+      100.0,
+      68,
+      90
+    ],
+    "note": "I2C pull-up",
+    "lcsc": "C23162",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J9",
+    "value": "Spare I2C ch6/ch7 1x6",
+    "fp": "TrueSkate:Edge_PinHeader_1x06_P2.54mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "nets": [
+      "GND",
+      "3V3",
+      "MUX_SD6",
+      "MUX_SC6",
+      "MUX_SD7",
+      "MUX_SC7"
+    ],
+    "page": "mux",
+    "sch": [
+      130,
+      150
+    ],
+    "pcb": [
+      84,
+      97,
+      90
+    ],
+    "note": "Spare mux channels",
+    "lcsc": "",
+    "assembly": "Hand",
+    "pin_names": [
+      "GND",
+      "3V3",
+      "SD6",
+      "SC6",
+      "SD7",
+      "SC7"
+    ]
+  },
+  {
+    "ref": "U4",
+    "value": "74LVC2G07GW",
+    "fp": "TrueSkate:Edge_SOT-363_SC-70-6",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "nets": [
+      "WRIST_TX",
+      "GND",
+      "SERVO_DATA",
+      "WRIST_RX",
+      "3V3",
+      "SERVO_DATA"
+    ],
+    "page": "wrist",
+    "sch": [
+      120,
+      80
+    ],
+    "pcb": [
+      152,
+      140,
+      0
+    ],
+    "note": "Nexperia dual open-drain buffer",
+    "lcsc": "C52140489",
+    "assembly": "JLC",
+    "pin_names": [
+      "1A",
+      "GND",
+      "2A",
+      "2Y",
+      "VCC",
+      "1Y"
+    ]
+  },
+  {
+    "ref": "C4",
+    "value": "100nF 50V X7R 0603",
+    "fp": "TrueSkate:Edge_C_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "3V3",
+      "GND"
+    ],
+    "page": "wrist",
+    "sch": [
+      60,
+      150
+    ],
+    "pcb": [
+      152,
+      136,
+      0
+    ],
+    "note": "Buffer bypass",
+    "lcsc": "C14663",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R5",
+    "value": "1k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "SERVO_DATA",
+      "3V3"
+    ],
+    "page": "wrist",
+    "sch": [
+      190,
+      150
+    ],
+    "pcb": [
+      157,
+      140,
+      90
+    ],
+    "note": "DATA pull-up",
+    "lcsc": "C21190",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "R6",
+    "value": "1k 0603",
+    "fp": "TrueSkate:Edge_R_0603_1608Metric",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "WRIST_RX",
+      "3V3"
+    ],
+    "page": "wrist",
+    "sch": [
+      60,
+      175
+    ],
+    "pcb": [
+      147,
+      140,
+      90
+    ],
+    "note": "RX pull-up",
+    "lcsc": "C21190",
+    "assembly": "JLC"
+  },
+  {
+    "ref": "J7",
+    "value": "STS3215 servo 5264-3P",
+    "fp": "TrueSkate:Edge_Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "GND",
+      "12V_FUSED",
+      "SERVO_DATA"
+    ],
+    "page": "wrist",
+    "sch": [
+      190,
+      60
+    ],
+    "pcb": [
+      164,
+      114,
+      270
+    ],
+    "note": "BOOMELE 5264-3A, Mini-SPOX compatible; JLC hand-solders (THT)",
+    "lcsc": "C146133",
+    "assembly": "JLC",
+    "pin_names": [
+      "GND",
+      "12V",
+      "DATA"
+    ]
+  },
+  {
+    "ref": "J8",
+    "value": "STS3215 servo 5264-3P",
+    "fp": "TrueSkate:Edge_Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nets": [
+      "GND",
+      "12V_FUSED",
+      "SERVO_DATA"
+    ],
+    "page": "wrist",
+    "sch": [
+      190,
+      95
+    ],
+    "pcb": [
+      164,
+      127,
+      270
+    ],
+    "note": "BOOMELE 5264-3A, Mini-SPOX compatible; JLC hand-solders (THT)",
+    "lcsc": "C146133",
+    "assembly": "JLC",
+    "pin_names": [
+      "GND",
+      "12V",
+      "DATA"
+    ]
+  },
+  {
+    "ref": "C7",
+    "value": "1000uF 35V EEUFR1V102B",
+    "fp": "TrueSkate:Edge_CP_Radial_D12.5mm_P5.00mm",
+    "pins": [
+      "1",
+      "2"
+    ],
+    "nets": [
+      "12V_FUSED",
+      "GND"
+    ],
+    "page": "wrist",
+    "sch": [
+      60,
+      100
+    ],
+    "pcb": [
+      147,
+      112,
+      0
+    ],
+    "note": "Servo bulk; same type as axis bulk",
+    "lcsc": "C128476",
+    "assembly": "Hand"
+  }
+]
