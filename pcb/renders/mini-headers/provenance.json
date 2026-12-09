@@ -1,0 +1,14 @@
+{
+  "renderer": "Blender Cycles CPU, 24 samples, deterministic meshes",
+  "geometry_source": "pcb/sources/mini-geometry.json; native footprint mounting drills",
+  "contacts": 15,
+  "control": 10,
+  "phase": 3,
+  "power": 2,
+  "power_pitch_mm": 4.953,
+  "limitations": [
+    "Component package bodies/positions simplified",
+    "Connector bodies and seated height illustrative; final mating parts not yet selected",
+    "Carrier shown as cropped substrate with exact socket contact centres, not full copper model"
+  ]
+}
